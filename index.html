@@ -1,0 +1,1784 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Holiday Xpress In | Tours and Travels</title>
+
+<meta name="description" content="Holiday Xpress In Tours and Travels - Explore beautiful destinations, discover exciting holiday packages and create unforgettable travel memories.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================
+   1. BRAND COLORS AND GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --green: #064B3B;
+    --green-dark: #033629;
+    --green-light: #EAF2ED;
+
+    --gold: #B99B50;
+    --gold-light: #D9C58B;
+
+    --background: #FAF9F5;
+    --white: #FFFFFF;
+
+    --heading: #24332C;
+    --text: #68766E;
+    --border: #E8E8DF;
+
+    --shadow: 0 12px 35px rgba(6, 75, 59, 0.09);
+
+    --radius: 16px;
+    --radius-lg: 25px;
+
+    --heading-font: 'Playfair Display', serif;
+    --body-font: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--body-font);
+    background: var(--background);
+    color: var(--heading);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 47px);
+    color: var(--green);
+    line-height: 1.2;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* =========================================
+   2. BUTTONS
+========================================= */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: var(--green);
+    color: var(--white);
+    padding: 13px 26px;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--green-dark);
+    transform: translateY(-3px);
+}
+
+.btn-gold {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--green-dark);
+}
+
+.btn-gold:hover {
+    background: var(--white);
+    border-color: var(--white);
+}
+
+/* =========================================
+   3. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(250, 249, 245, 0.94);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(185, 155, 80, 0.2);
+}
+
+.nav-inner {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Original uploaded brand logo */
+
+.brand-logo {
+    width: 135px;
+    height: 84px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-cta {
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    color: var(--green);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 780px;
+    height: 100vh;
+    max-height: 950px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 36, 27, 0.85),
+            rgba(3, 36, 27, 0.35)
+        ),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero-content {
+    width: min(1180px, 90%);
+    margin: auto;
+    padding-top: 110px;
+    color: white;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 9px 17px;
+    border: 1px solid rgba(217, 197, 139, 0.8);
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    max-width: 750px;
+    font-family: var(--heading-font);
+    font-size: clamp(45px, 7vw, 78px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 570px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.87);
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   5. QUICK SEARCH BOX
+========================================= */
+
+.search-box {
+    max-width: 1000px;
+    margin-top: 55px;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+
+    background: rgba(255,255,255,0.94);
+    backdrop-filter: blur(18px);
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.search-field {
+    padding: 0 12px;
+    border-right: 1px solid var(--border);
+}
+
+.search-field label {
+    display: block;
+    font-size: 10px;
+    color: var(--green);
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.search-field input,
+.search-field select {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--heading);
+    font-size: 12px;
+    padding: 5px 0;
+}
+
+.search-box .btn {
+    white-space: nowrap;
+}
+
+/* =========================================
+   6. DESTINATIONS
+========================================= */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 250px 250px;
+    gap: 18px;
+}
+
+.destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius);
+    color: white;
+    isolation: isolate;
+}
+
+.destination-card:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.destination-card:nth-child(4) {
+    grid-column: span 2;
+}
+
+.destination-card img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        transparent 15%,
+        rgba(0,0,0,0.8)
+    );
+}
+
+.destination-info {
+    position: absolute;
+    left: 23px;
+    bottom: 23px;
+}
+
+.destination-info span {
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.destination-info h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    margin: 5px 0;
+}
+
+.destination-info p {
+    font-size: 11px;
+    color: rgba(255,255,255,0.9);
+}
+
+/* =========================================
+   7. TOUR PACKAGES
+========================================= */
+
+.packages {
+    background: var(--green-light);
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.35s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-image {
+    height: 235px;
+    position: relative;
+    overflow: hidden;
+}
+
+.package-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.package-card:hover .package-image img {
+    transform: scale(1.07);
+}
+
+.duration {
+    position: absolute;
+    top: 17px;
+    left: 17px;
+    padding: 7px 12px;
+    background: white;
+    color: var(--green);
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.package-content {
+    padding: 23px;
+}
+
+.rating {
+    color: var(--gold);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.rating span {
+    color: var(--text);
+    font-size: 10px;
+    margin-left: 5px;
+}
+
+.package-content h3 {
+    font-family: var(--heading-font);
+    font-size: 23px;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.package-content p {
+    color: var(--text);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.package-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 17px;
+}
+
+.price {
+    color: var(--green);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.price small {
+    display: block;
+    font-size: 10px;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.details-link {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.details-link:hover {
+    color: var(--green);
+}
+
+/* =========================================
+   8. WHY CHOOSE US
+========================================= */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.why-card {
+    background: white;
+    padding: 30px 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: var(--gold);
+}
+
+.why-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    background: var(--green-light);
+    border: 1px solid rgba(185,155,80,0.3);
+    border-radius: 50%;
+    font-size: 27px;
+}
+
+.why-card h3 {
+    color: var(--green);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 11px;
+}
+
+/* =========================================
+   9. TESTIMONIALS
+========================================= */
+
+.testimonials {
+    background: #F0F2EB;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+}
+
+.quote {
+    font-family: var(--heading-font);
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--heading);
+    margin: 18px 0 25px;
+}
+
+.traveler {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+}
+
+.traveler img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.traveler h4 {
+    color: var(--green);
+    font-size: 12px;
+}
+
+.traveler span {
+    font-size: 10px;
+    color: var(--text);
+}
+
+/* =========================================
+   10. NEWSLETTER
+========================================= */
+
+.newsletter {
+    padding: 85px 0;
+}
+
+.newsletter-box {
+    background:
+        linear-gradient(
+            rgba(3,54,41,0.93),
+            rgba(3,54,41,0.90)
+        ),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1500&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: var(--radius-lg);
+    padding: 65px 25px;
+    color: white;
+    text-align: center;
+}
+
+.newsletter-box h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 12px 0;
+}
+
+.newsletter-box p {
+    color: rgba(255,255,255,0.8);
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: auto;
+    padding: 6px;
+    background: white;
+    border-radius: 5px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px 16px;
+    font-size: 12px;
+}
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+footer {
+    background: var(--green-dark);
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.footer-logo {
+    width: 145px;
+    height: 120px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: 16px;
+}
+
+.footer-brand p {
+    max-width: 270px;
+    color: #C5D3CA;
+    font-size: 12px;
+}
+
+.footer-column h3 {
+    font-size: 14px;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    color: #C5D3CA;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: var(--gold-light);
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--green-dark);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    color: #C5D3CA;
+    font-size: 10px;
+}
+
+/* =========================================
+   12. RESPONSIVE TABLET DESIGN
+========================================= */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .brand-logo {
+        width: 110px;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 260px 220px 220px;
+    }
+
+    .destination-card:first-child {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .destination-card:nth-child(4) {
+        grid-column: span 2;
+    }
+
+    .package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================================
+   13. RESPONSIVE MOBILE DESIGN
+========================================= */
+
+@media (max-width: 680px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .nav-inner {
+        height: 75px;
+    }
+
+    .brand-logo {
+        width: 115px;
+        height: 70px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0 5%;
+
+        background: var(--background);
+
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        opacity: 0;
+
+        transition: 0.35s ease;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    .nav-links li {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 0;
+        font-size: 13px;
+    }
+
+    .menu-toggle:checked ~ .nav-links {
+        max-height: 400px;
+        visibility: visible;
+        opacity: 1;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 900px;
+        max-height: none;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding-top: 120px;
+        padding-bottom: 55px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 18px;
+        margin-top: 35px;
+    }
+
+    .search-field {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 8px 5px 12px;
+    }
+
+    .search-box .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 240px 185px 185px;
+        gap: 12px;
+    }
+
+    .destination-card:first-child {
+        grid-column: span 2;
+    }
+
+    .destination-card:nth-child(4) {
+        grid-column: span 2;
+    }
+
+    .destination-info {
+        left: 13px;
+        bottom: 13px;
+    }
+
+    .destination-info h3 {
+        font-size: 19px;
+    }
+
+    .destination-info p {
+        font-size: 9px;
+    }
+
+    .package-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-grid {
+        gap: 12px;
+    }
+
+    .why-card {
+        padding: 22px 12px;
+    }
+
+    .why-card h3 {
+        font-size: 12px;
+    }
+
+    .why-card p {
+        font-size: 10px;
+    }
+
+    .newsletter-box {
+        padding: 48px 18px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 10px;
+        background: transparent;
+        padding: 0;
+    }
+
+    .newsletter-form input {
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 20px;
+    }
+
+}
+
+/* =========================================
+   14. SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .destination-info h3 {
+        font-size: 17px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVIGATION
+========================================= -->
+
+<header class="navbar">
+
+    <div class="container nav-inner">
+
+        <a href="#home" aria-label="Holiday Xpress home">
+            <img
+                src="HolidayXin.png"
+                alt="Holiday Xpress In Tours and Travels"
+                class="brand-logo"
+            >
+        </a>
+
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="menu-toggle"
+        >
+
+        <label
+            for="menu-toggle"
+            class="hamburger"
+            aria-label="Toggle navigation"
+        >
+            ☰
+        </label>
+
+        <ul class="nav-links">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <a href="https://wa.me/918080020224?text=Hello%20Holiday%20Xpress%2C%20I%20would%20like%20to%20book%20a%20holiday%20package."
+    class="btn nav-cta"
+    target="_blank"
+    rel="noopener noreferrer">
+    Book Now ↗
+</a>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================
+     HERO SECTION
+========================================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            ✦ Your Journey Begins Here
+        </span>
+
+        <h1>
+            Explore The World.<br>
+            <span>Create Memories.</span>
+        </h1>
+
+        <p class="hero-description">
+            Welcome to Holiday Xpress In Tours and Travels.
+            Discover beautiful destinations, exciting holiday
+            packages and unforgettable travel experiences.
+            Let's make your next journey extraordinary.
+        </p>
+
+        <a href="#packages" class="btn btn-gold">
+            Explore Our Packages ↗
+        </a>
+
+
+        <!-- Travel Search -->
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     POPULAR DESTINATIONS
+========================================= -->
+
+<section class="section" id="destinations">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Explore The World
+            </span>
+
+            <h2>Popular Destinations</h2>
+
+            <p>
+                Discover breathtaking destinations and
+                experience the beauty of the world with us.
+            </p>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+            <article class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
+                    alt="Kyoto Japan"
+                    loading="lazy"
+                >
+
+                <div class="destination-info">
+
+                    <span>Japan · Asia</span>
+                    <h3>Kyoto, Japan</h3>
+                    <p>Starting from ₹45,999 / person</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=85"
+                    alt="Amalfi Coast Italy"
+                    loading="lazy"
+                >
+
+                <div class="destination-info">
+
+                    <span>Italy · Europe</span>
+                    <h3>Amalfi Coast</h3>
+                    <p>Starting from ₹69,999 / person</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=85"
+                    alt="Swiss Alps"
+                    loading="lazy"
+                >
+
+                <div class="destination-info">
+
+                    <span>Switzerland · Europe</span>
+                    <h3>Swiss Alps</h3>
+                    <p>Starting from ₹59,999 / person</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85"
+                    alt="Bali Indonesia"
+                    loading="lazy"
+                >
+
+                <div class="destination-info">
+
+                    <span>Indonesia · Asia</span>
+                    <h3>Bali Escape</h3>
+                    <p>Starting from ₹29,999 / person</p>
+
+                </div>
+
+            </article>
+
+
+            <article class="destination-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=85"
+                    alt="Dubai UAE"
+                    loading="lazy"
+                >
+
+                <div class="destination-info">
+
+                    <span>UAE · Middle East</span>
+                    <h3>Dubai</h3>
+                    <p>Starting from ₹24,999 / person</p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FEATURED TOUR PACKAGES
+========================================= -->
+
+<section class="section packages" id="packages">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Handpicked Experiences
+            </span>
+
+            <h2>Our Featured Tour Packages</h2>
+
+            <p>
+                Carefully selected holiday experiences
+                designed to make every moment memorable.
+            </p>
+
+        </div>
+
+
+        <div class="package-grid">
+
+
+            <!-- PACKAGE 1 -->
+
+            <article class="package-card">
+
+                <div class="package-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=85"
+                        alt="Bali holiday"
+                        loading="lazy"
+                    >
+
+                    <span class="duration">
+                        7 Days / 6 Nights
+                    </span>
+
+                </div>
+
+                <div class="package-content">
+
+                    <div class="rating">
+                        ★★★★★
+                        <span>4.9 (128 Reviews)</span>
+                    </div>
+
+                    <h3>Magical Bali Escape</h3>
+
+                    <p>
+                        Explore beautiful beaches, temples,
+                        waterfalls and tropical island life.
+                    </p>
+
+                    <div class="package-bottom">
+
+                        <div class="price">
+                            ₹29,999
+                            <small>Per Person</small>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            View Details ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PACKAGE 2 -->
+
+            <article class="package-card">
+
+                <div class="package-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85"
+                        alt="Swiss mountain holiday"
+                        loading="lazy"
+                    >
+
+                    <span class="duration">
+                        6 Days / 5 Nights
+                    </span>
+
+                </div>
+
+                <div class="package-content">
+
+                    <div class="rating">
+                        ★★★★★
+                        <span>4.8 (96 Reviews)</span>
+                    </div>
+
+                    <h3>Swiss Mountain Dream</h3>
+
+                    <p>
+                        Experience stunning mountain villages,
+                        alpine scenery and beautiful landscapes.
+                    </p>
+
+                    <div class="package-bottom">
+
+                        <div class="price">
+                            ₹59,999
+                            <small>Per Person</small>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            View Details ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PACKAGE 3 -->
+
+            <article class="package-card">
+
+                <div class="package-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85"
+                        alt="Dubai holiday"
+                        loading="lazy"
+                    >
+
+                    <span class="duration">
+                        5 Days / 4 Nights
+                    </span>
+
+                </div>
+
+                <div class="package-content">
+
+                    <div class="rating">
+                        ★★★★★
+                        <span>4.9 (154 Reviews)</span>
+                    </div>
+
+                    <h3>Luxury Dubai Experience</h3>
+
+                    <p>
+                        Discover luxury hotels, desert safaris,
+                        shopping and modern city attractions.
+                    </p>
+
+                    <div class="package-bottom">
+
+                        <div class="price">
+                            ₹24,999
+                            <small>Per Person</small>
+                        </div>
+
+                        <a href="#contact" class="details-link">
+                            View Details ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     WHY CHOOSE US
+========================================= -->
+
+<section class="section" id="why-us">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                The Holiday Xpress Difference
+            </span>
+
+            <h2>Why Travel With Us?</h2>
+
+            <p>
+                Your comfort, happiness and memorable
+                travel experiences are our priority.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <article class="why-card">
+
+                <div class="why-icon">🧭</div>
+
+                <h3>Curated Itineraries</h3>
+
+                <p>
+                    Carefully planned journeys
+                    to suit your travel preferences.
+                </p>
+
+            </article>
+
+
+            <article class="why-card">
+
+                <div class="why-icon">🌍</div>
+
+                <h3>24/7 Travel Support</h3>
+
+                <p>
+                    Dedicated assistance to make
+                    your journey comfortable.
+                </p>
+
+            </article>
+
+
+            <article class="why-card">
+
+                <div class="why-icon">💎</div>
+
+                <h3>Best Value Packages</h3>
+
+                <p>
+                    Enjoy memorable holidays
+                    at competitive prices.
+                </p>
+
+            </article>
+
+
+            <article class="why-card">
+
+                <div class="why-icon">🌱</div>
+
+                <h3>Responsible Tourism</h3>
+
+                <p>
+                    Explore the world while
+                    respecting local communities.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     TRAVELER TESTIMONIALS
+========================================= -->
+
+<section class="section testimonials" id="testimonials">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Happy Travelers
+            </span>
+
+            <h2>What Our Travelers Say</h2>
+
+            <p>
+                Every journey creates a story.
+                We look forward to being part of yours.
+            </p>
+
+        </div>
+
+
+        <div class="testimonial-grid">
+
+
+            <article class="testimonial-card">
+
+                <div class="rating">★★★★★</div>
+
+                <p class="quote">
+                    "Our Bali vacation was amazing.
+                    Everything was well organized and
+                    the entire experience was memorable."
+                </p>
+
+                <div class="traveler">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80"
+                        alt="Traveler portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h4>Priya Sharma</h4>
+                        <span>Bali Holiday · India</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="testimonial-card">
+
+                <div class="rating">★★★★★</div>
+
+                <p class="quote">
+                    "Switzerland was a dream come true.
+                    Beautiful locations, wonderful hotels
+                    and a fantastic holiday experience."
+                </p>
+
+                <div class="traveler">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+                        alt="Traveler portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h4>Rahul Mehta</h4>
+                        <span>Swiss Alps · India</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <article class="testimonial-card">
+
+                <div class="rating">★★★★★</div>
+
+                <p class="quote">
+                    "Our family trip to Dubai was smooth
+                    and enjoyable. We had a wonderful time
+                    exploring the city together."
+                </p>
+
+                <div class="traveler">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
+                        alt="Traveler portrait"
+                        loading="lazy"
+                    >
+
+                    <div>
+                        <h4>Neha Kapoor</h4>
+                        <span>Dubai Holiday · India</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     NEWSLETTER
+========================================= -->
+
+<section class="newsletter">
+
+    <div class="container">
+
+        <div class="newsletter-box">
+
+            <span class="section-label" style="color:#D9C58B;">
+                Your Next Adventure Awaits
+            </span>
+
+            <h2>
+                Let's Make Your Travel Dreams Come True
+            </h2>
+
+            <p>
+                Get travel inspiration, exclusive holiday offers
+                and exciting destination updates.
+            </p>
+
+            <a
+        href="https://wa.me/918080020224?text=Hello%20Holiday%20Xpress!%20I%20would%20like%20to%20subscribe%20to%20your%20travel%20updates%20and%20exclusive%20holiday%20offers."
+        class="btn btn-gold"
+        target="_blank"
+        rel="noopener noreferrer">
+        Subscribe on WhatsApp ↗
+    </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer id="contact">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <a href="#home">
+                    <img
+                        src="HolidayXin.png"
+                        alt="Holiday Xpress In Tours and Travels"
+                        class="footer-logo"
+                        loading="lazy"
+                    >
+                </a>
+
+                <p>
+                    Discover the world with Holiday Xpress In.
+                    We help you create beautiful travel memories
+                    through exciting holiday experiences.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       aria-label="Facebook">f</a>
+
+                    <a href="https://www.instagram.com/"
+                       aria-label="Instagram">ig</a>
+
+                    <a href="https://www.linkedin.com/"
+                       aria-label="LinkedIn">in</a>
+
+                    <a href="https://www.youtube.com/"
+                       aria-label="YouTube">▶</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#packages">Tour Packages</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- DESTINATIONS -->
+
+            <div class="footer-column">
+
+                <h3>Destinations</h3>
+
+                <ul>
+                    <li><a href="#destinations">Bali, Indonesia</a></li>
+                    <li><a href="#destinations">Dubai, UAE</a></li>
+                    <li><a href="#destinations">Kyoto, Japan</a></li>
+                    <li><a href="#destinations">Swiss Alps</a></li>
+                    <li><a href="#destinations">Amalfi Coast</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-column">
+
+                <h3>Contact Us</h3>
+
+                <ul>
+                    <li>📍 Mumbai, Maharashtra, India</li>
+                    <li>📞 +91 80800 20224</li>
+                    <li>✉ info@holidayxpress.in</li>
+                    <li>🕒 Monday - Saturday</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © 2026 Holiday Xpress In Tours and Travels.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
